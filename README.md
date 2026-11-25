@@ -232,7 +232,7 @@ Peec lets each paid plan choose three models from ChatGPT, AI Mode, AI Overviews
 
 ### Dropped from the list
 
-Profound appeared in earlier versions of the source roundup. Its current pricing page offers brands a free trial or a custom Enterprise plan and does not name Grok on any plan, including the agency engine list. Without a published Grok plan there was nothing honest to put in the table.
+Profound is left out of the table. Its current pricing page offers brands a free trial or a custom Enterprise plan and does not name Grok on any plan, including the agency engine list. Without a published Grok plan there was nothing honest to put in the table.
 
 ## How to choose
 
@@ -264,11 +264,11 @@ In GA4, build an exploration or segment filtered on the session source for Grok'
 
 Mangools and Peec AI publish euro prices. The script keeps each vendor's own currency rather than converting, so the figures match what you will see at checkout.
 
-## Contributing and credits
+## Contributing
 
 To fix a price or add a tool, edit [tools.yaml](tools.yaml), run `python render_table.py --write`, and open a pull request as described in [CONTRIBUTING.md](CONTRIBUTING.md). CI runs `--check` and fails if the table and the data disagree.
 
-The shortlist started from the AIclicks roundup of [best Grok rank trackers](https://aiclicks.io/blog/best-grok-tracking-tools). AIclicks is featured first here and that is disclosed. The Grok premium column, the price corrections and the writeups are our own, checked against vendor pricing pages in October 2026. Vendor review scores were left out on purpose.
+The Grok premium column, the price corrections and the writeups were checked against vendor pricing pages in October 2026. Vendor review scores are left out on purpose.
 
 ## License
 
