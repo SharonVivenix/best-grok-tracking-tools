@@ -13,7 +13,8 @@
 # grok_premium  is NOT stored here. render_table.py computes it as
 #               grok_price minus entry_price, so the two cannot drift.
 #
-# Prices checked against live vendor pricing pages on 2026-10-29.
+# Prices checked against live vendor pricing pages on
+# 30 December, heading into 2027.
 # Row order after AIclicks follows grok_price, cheapest first, with
 # unpublished prices last.
 
@@ -30,18 +31,6 @@ tools:
     trial: "3 days, every plan"
     best_for: "Teams that want Grok tracking plus a list of fixes on the entry plan"
 
-  - name: Rankscale
-    url: https://rankscale.ai
-    currency: "$"
-    entry_price: 17
-    entry_plan: "Essentials, billed yearly at $204"
-    grok_price: 17
-    grok_plan: "Essentials, 17+ engines on every tier, Grok named on the homepage only"
-    grok_confirmed: false
-    refresh: "Hourly to monthly, you pick"
-    trial: "Free trial on Pro"
-    best_for: "Fast moving categories that need checks more often than once a day"
-
   - name: Mangools AI Search Watcher
     url: https://mangools.com/ai-search-watcher
     currency: "€"
@@ -54,29 +43,29 @@ tools:
     trial: "Free account, no card"
     best_for: "SEO teams already paying for Mangools keyword tools"
 
+  - name: Rankscale
+    url: https://rankscale.ai
+    currency: "$"
+    entry_price: 99
+    entry_plan: "Pro, monthly"
+    grok_price: 99
+    grok_plan: "Pro, 20+ engines on every plan, Grok named on the homepage only"
+    grok_confirmed: false
+    refresh: "Hourly to monthly, you pick"
+    trial: "7 days"
+    best_for: "Fast moving categories that need checks more often than once a day"
+
   - name: Cairrot
     url: https://cairrot.com
     currency: "$"
-    entry_price: 39
-    entry_plan: "Starter, ChatGPT and Perplexity only"
-    grok_price: 64
-    grok_plan: "Starter plus the Grok add on from $25"
+    entry_price: 75
+    entry_plan: "Starter, any 3 engines, Grok not among them"
+    grok_price: 124
+    grok_plan: "Starter plus the $49 Grok add on"
     grok_confirmed: true
     refresh: "Not stated"
     trial: "Free trial"
     best_for: "Builders who want an ungated API on the cheapest plan"
-
-  - name: Rankability
-    url: https://www.rankability.com
-    currency: "$"
-    entry_price: 97
-    entry_plan: "Starter, monthly"
-    grok_price: 97
-    grok_plan: "Starter, same 11 platforms on every paid tier"
-    grok_confirmed: true
-    refresh: "Daily"
-    trial: "7 days, card required"
-    best_for: "Agencies that track and also produce content for clients"
 
   - name: AthenaHQ
     url: https://www.athenahq.ai
@@ -94,13 +83,13 @@ tools:
     url: https://www.airankchecker.net
     currency: "$"
     entry_price: 499
-    entry_plan: "Platform, 150 prompts, 5 platforms of your choice"
+    entry_plan: "Growth, 150 prompts, 5 platforms of your choice"
     grok_price: 499
-    grok_plan: "Platform, Grok listed as an engine, choice of 5 not confirmed"
+    grok_plan: "Growth, Grok listed as an engine, choice of 5 not confirmed"
     grok_confirmed: false
     refresh: "Not stated"
     trial: "None, demo only"
-    best_for: "Buyers who want a done for you service tier at $899"
+    best_for: "Buyers who want articles written and published with the tracking"
 
   - name: Orchly
     url: https://orchly.ai
@@ -125,3 +114,15 @@ tools:
     refresh: "Daily"
     trial: "Not stated"
     best_for: "Brands that only need Grok later and want clean reports on the other engines now"
+
+  - name: Rankability
+    url: https://www.rankability.com
+    currency: "$"
+    entry_price: 97
+    entry_plan: "Starter, monthly"
+    grok_price: null
+    grok_plan: "Enterprise only, custom pricing"
+    grok_confirmed: true
+    refresh: "Daily"
+    trial: "7 days, card required"
+    best_for: "Agencies that produce client content and can wait for Grok"

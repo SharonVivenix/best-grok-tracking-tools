@@ -5,9 +5,9 @@
   </a>
 </p>
 
-Open the pricing page of almost any AI visibility vendor and Grok is there, usually in a row of small engine logos. Click through to the plan you can actually afford and it often disappears. Of the nine tools in this repo, three confirm Grok on the plan you see first and two more probably include it. The other four move it to an add on, a tier several hundred dollars higher, or an Enterprise contract with no public price. That gap is the whole reason this list exists. Most roundups of the [best grok rank tracker tools](https://aiclicks.io/) quote the sticker price. This one quotes the price of the plan that switches Grok on, and then subtracts.
+Open the pricing page of almost any AI visibility vendor and Grok is there, usually in a row of small engine logos. Click through to the plan you can actually afford and it often disappears. Of the nine tools in this repo, two confirm Grok on the plan you see first and two more probably include it. The other five move it to an add on, a tier several hundred dollars higher, or an Enterprise contract with no public price. That gap is the whole reason this list exists. Most roundups of the [best grok rank tracker tools](https://aiclicks.io/) quote the sticker price. This one quotes the price of the plan that switches Grok on, and then subtracts.
 
-The repo has two halves. The first is data: every price lives in [tools.yaml](tools.yaml), and [render_table.py](render_table.py) builds the table below from it and computes the Grok premium column itself, so a corrected price can never leave a stale total in the README. Prices were checked against each vendor's live pricing page on 29 October 2026. The second half is code: a small, dependency free Python tracker in [tracker/](tracker/) that sends your own prompts to Grok through the xAI Responses API with web and X search switched on, logs every answer and its sources, and reports mention rate, citation rate, share of voice and how much each prompt swings from day to day. Use it to sanity check any vendor on this list, or to run a few dozen prompts yourself before paying anyone.
+The repo has two halves. The first is data: every price lives in [tools.yaml](tools.yaml), and [render_table.py](render_table.py) builds the table below from it and computes the Grok premium column itself, so a corrected price can never leave a stale total in the README. Prices were checked against each vendor's live pricing page on 30 December, heading into 2027. The second half is code: a small, dependency free Python tracker in [tracker/](tracker/) that sends your own prompts to Grok through the xAI Responses API with web and X search switched on, logs every answer and its sources, and reports mention rate, citation rate, share of voice and how much each prompt swings from day to day. Use it to sanity check any vendor on this list, or to run a few dozen prompts yourself before paying anyone.
 
 ```
 .
@@ -41,14 +41,14 @@ Two buying rules follow from that, and both shape the columns below.
 | Tool | Sticker price | Cheapest plan with Grok | Grok premium | Refresh | Trial | Best for |
 | --- | --- | --- | --- | --- | --- | --- |
 | [AIclicks](https://aiclicks.io) | $59/mo, Starter, monthly | $59/mo, Starter, Grok is one of the selectable models | None | Daily | 3 days, every plan | Teams that want Grok tracking plus a list of fixes on the entry plan |
-| [Rankscale](https://rankscale.ai) | $17/mo, Essentials, billed yearly at $204 | $17/mo, Essentials, 17+ engines on every tier, Grok named on the homepage only | None (confirm) | Hourly to monthly, you pick | Free trial on Pro | Fast moving categories that need checks more often than once a day |
 | [Mangools AI Search Watcher](https://mangools.com/ai-search-watcher) | €37.70/mo, Basic bundle, billed yearly | €37.70/mo, Basic bundle, Grok in the default engine list | None | Not stated | Free account, no card | SEO teams already paying for Mangools keyword tools |
-| [Cairrot](https://cairrot.com) | $39/mo, Starter, ChatGPT and Perplexity only | $64/mo, Starter plus the Grok add on from $25 | +$25 | Not stated | Free trial | Builders who want an ungated API on the cheapest plan |
-| [Rankability](https://www.rankability.com) | $97/mo, Starter, monthly | $97/mo, Starter, same 11 platforms on every paid tier | None | Daily | 7 days, card required | Agencies that track and also produce content for clients |
+| [Rankscale](https://rankscale.ai) | $99/mo, Pro, monthly | $99/mo, Pro, 20+ engines on every plan, Grok named on the homepage only | None (confirm) | Hourly to monthly, you pick | 7 days | Fast moving categories that need checks more often than once a day |
+| [Cairrot](https://cairrot.com) | $75/mo, Starter, any 3 engines, Grok not among them | $124/mo, Starter plus the $49 Grok add on | +$49 | Not stated | Free trial | Builders who want an ungated API on the cheapest plan |
 | [AthenaHQ](https://www.athenahq.ai) | Free, Essential, 5 engines without Grok | $295/mo, Starter, 3,600 credits across 11 models | +$295 | Not stated | Free Essential tier, no Grok | Teams that want GA4 and Search Console data next to Grok visibility |
-| [AI Rank Checker](https://www.airankchecker.net) | $499/mo, Platform, 150 prompts, 5 platforms of your choice | $499/mo, Platform, Grok listed as an engine, choice of 5 not confirmed | None (confirm) | Not stated | None, demo only | Buyers who want a done for you service tier at $899 |
+| [AI Rank Checker](https://www.airankchecker.net) | $499/mo, Growth, 150 prompts, 5 platforms of your choice | $499/mo, Growth, Grok listed as an engine, choice of 5 not confirmed | None (confirm) | Not stated | None, demo only | Buyers who want articles written and published with the tracking |
 | [Orchly](https://orchly.ai) | $49/mo, Essential, monthly | Any plan plus a paid Grok add on, price not published | Not published | Daily | 7 days, every plan | Content teams that want article writing in the same tool |
 | [Peec AI](https://peec.ai) | €85/mo, Starter, monthly, 3 models | Enterprise only, custom annual pricing | Not published | Daily | Not stated | Brands that only need Grok later and want clean reports on the other engines now |
+| [Rankability](https://www.rankability.com) | $97/mo, Starter, monthly | Enterprise only, custom pricing | Not published | Daily | 7 days, card required | Agencies that produce client content and can wait for Grok |
 <!-- TABLE:END -->
 
 Prices change often and some vendors show annual rates by default. Confirm on the vendor's own page before you buy.
@@ -172,36 +172,29 @@ The part that justifies the top spot is what happens after the number. The Recom
 **Watch for:** Starter caps you at 30 prompts and 3 models, so adding Grok means choosing which two other engines to keep.
 **Price:** $59, $189 and $499 per month, Enterprise custom, three day trial on every plan.
 
-### 2. Rankscale
-
-Rankscale is the only tool here that lets you set the refresh rate yourself, from hourly to monthly, on every tier. For a brand whose mentions move with X news cycles that is a real feature, not a settings menu. Pricing is credit based, so hourly checks burn credits fast.
-
-**Watch for:** Essentials is sold yearly only ($204, about $17 a month) with 120 credits and no rollover. The pricing page lists 17+ engines without naming Grok, while the homepage names xAI Grok. Ask before relying on it at the bottom tier.
-**Price:** Essentials about $17/mo yearly, Pro $99, Pro+ $229, Growth $385, Enterprise $780.
-
-### 3. Mangools AI Search Watcher
+### 2. Mangools AI Search Watcher
 
 Mangools tracks ChatGPT, AI Overviews, AI Mode, Gemini, Claude, Grok, Mistral and Llama, and Grok is in that default list rather than behind an upgrade. The catch is packaging. AI Search Watcher is not sold on its own, it comes inside the Mangools bundles alongside the keyword and SERP tools.
 
 **Watch for:** you pay for the whole bundle even if you only want the AI tracking. If you already use Mangools for keyword research, that cost is sunk and this becomes the cheapest confirmed Grok plan on the list.
 **Price:** from €37.70/mo billed yearly. A free account is available without a card.
 
+### 3. Rankscale
+
+Rankscale is the only tool here that lets you set the refresh rate yourself, from hourly to monthly, on every tier. For a brand whose mentions move with X news cycles that is a real feature, not a settings menu. Pricing is credit based, so hourly checks burn credits fast.
+
+**Watch for:** the old low cost Essentials tier is gone, so entry is now Pro with 1,200 credits. Unused credits roll over. The pricing page lists 20+ engines without naming Grok, while the homepage names xAI Grok. Ask before relying on it.
+**Price:** Pro $99 (about $84 billed yearly), Pro+ $229, larger plans above that, seven day trial.
+
 ### 4. Cairrot
 
-Cairrot's $39 Starter tracks ChatGPT and Perplexity only. Pro and Enterprise go to five engines, and Grok is still not one of them. Grok is a separate add on from $25, which puts real Grok coverage at $64 a month or more.
+Cairrot's $75 Starter tracks any three engines you choose, but Grok is not one of the choices. It is a separate add on at $49 a month on Starter, which puts real Grok coverage at $124 a month. On Pro the same add on costs $135.
 
-**Watch for:** Starter covers 15 prompts, a thin sample for a model as volatile as Grok.
+**Watch for:** the add on price climbs with the plan, so a bigger prompt count also means a bigger Grok bill.
 **Strength:** an ungated API on every plan, rare at this price.
-**Price:** $39, $99 and $299 per month, plus the Grok add on.
+**Price:** $75, $219 and $349 per month, plus the Grok add on.
 
-### 5. Rankability
-
-Rankability gives every paid plan the same 11 platforms, Grok included, so the Starter price is the Grok price. The product leans toward agencies: unlimited client workspaces, daily tracking, and content production credits bundled into the plans.
-
-**Watch for:** the trial needs a card and has limited usage, so plan your test prompts before you start the clock.
-**Price:** $97, $297 and $497 per month for 100, 300 and 500 tracked AI queries, or $970, $2,970 and $4,970 yearly.
-
-### 6. AthenaHQ
+### 5. AthenaHQ
 
 AthenaHQ has the widest gap between first impression and Grok reality. The free Essential plan covers ChatGPT, Perplexity, AI Overviews, Gemini and Copilot, five engines and no Grok. Grok arrives with Starter at $295 a month, which buys 3,600 credits across 11 models.
 
@@ -209,36 +202,43 @@ AthenaHQ has the widest gap between first impression and Grok reality. The free 
 **Strength:** GA4 and Search Console integrations on the paid plans.
 **Price:** Essential free, Starter $295/mo, Enterprise custom, about 17% off on annual billing.
 
-### 7. AI Rank Checker
+### 6. AI Rank Checker
 
-Older roundups describe AI Rank Checker as a pay per check wallet with no subscription. That is out of date. Its pricing page now says the product was acquired by Cognizo and the wallet system was retired. What remains is a subscription: Platform at $499 a month for 150 prompts across five platforms you choose, and a Done for You tier at $899.
+Older roundups describe AI Rank Checker as a pay per check wallet with no subscription. That is out of date. Its pricing page now says the product was acquired by Cognizo and the wallet system was retired. What remains is a subscription: Growth at $499 a month for 150 prompts across five platforms, and Pro at $999 for 350 prompts.
 
-**Watch for:** Grok is in the engine list, but whether it can be one of your five Platform picks is not stated. There is no self serve checkout, only a demo booking.
-**Price:** $499 and $899 per month, Enterprise custom.
+**Watch for:** Grok is in the engine list, but whether it can be one of your five platforms is not stated. There is no self serve checkout, only a demo booking.
+**Price:** $499 and $999 per month, Enterprise custom.
 
-### 8. Orchly
+### 7. Orchly
 
 Orchly bundles ChatGPT, Google AI Overview and Perplexity into its plans and sells Gemini, AI Mode, Grok and Claude as paid add ons. The add on price is not published, so the Grok premium cell stays empty until you ask.
 
 **Watch for:** Essential tracks 25 prompts. Pro adds article writing and refresh agents if you want content tools in the same place.
 **Price:** Essential $49/mo, Pro $125/mo, lower on yearly billing, seven day trial on all plans.
 
-### 9. Peec AI
+### 8. Peec AI
 
 Peec lets each paid plan choose three models from ChatGPT, AI Mode, AI Overviews, Copilot, Gemini and Naver AI. Grok is not on that list and not in the add on list either. It appears only in the Enterprise column.
 
 **Watch for:** if Grok is the reason you are shopping, Peec is the wrong starting point today.
 **Price:** Starter €85/mo or €70 yearly, Pro €205, Advanced €425, Enterprise custom.
 
+### 9. Rankability
+
+Rankability used to give every paid plan the same engines. Its pricing page now ties engines to the tier: Starter reads ChatGPT, AI Mode and AI Overviews, Growth adds Gemini and Perplexity, Pro adds Copilot, DeepSeek and Meta AI, and Grok waits for Enterprise. The product still leans toward agencies, with content production credits bundled into the plans.
+
+**Watch for:** the seven day trial needs a card, has limited usage, and will not show you Grok.
+**Price:** $97, $297 and $497 per month, Enterprise custom, lower on yearly billing.
+
 ### Dropped from the list
 
-Profound is left out of the table. Its current pricing page offers brands a free trial or a custom Enterprise plan and does not name Grok on any plan, including the agency engine list. Without a published Grok plan there was nothing honest to put in the table.
+Profound is left out of the table. Its current pricing page offers brands a demo and a custom Enterprise plan, and does not name Grok on any plan, including the agency engine list. Without a published Grok plan there was nothing honest to put in the table.
 
 ## How to choose
 
 Answer these in order and the shortlist usually shrinks to two tools.
 
-1. **Is Grok included on the plan you would actually buy?** Read the plan column, not the engine logos. AIclicks, Mangools and Rankability name Grok at their entry price. Rankscale and AI Rank Checker need a direct question. AthenaHQ, Cairrot, Orchly and Peec charge more for it.
+1. **Is Grok included on the plan you would actually buy?** Read the plan column, not the engine logos. AIclicks and Mangools name Grok at their entry price. Rankscale and AI Rank Checker need a direct question. AthenaHQ, Cairrot, Orchly, Peec and Rankability charge more for it.
 2. **How fast does your category move on X?** If a single viral post can reshape the answers, you want daily checks at minimum and probably Rankscale's hourly option for launch weeks. Slower categories are fine on daily.
 3. **Do you want a number or a next step?** A visibility rate tells you there is a gap. A tool that lists the sources Grok cited and what to do about each one tells you how to close it. AIclicks is built around the second kind, and most tools on this list stop at the first.
 
@@ -268,7 +268,7 @@ Mangools and Peec AI publish euro prices. The script keeps each vendor's own cur
 
 To fix a price or add a tool, edit [tools.yaml](tools.yaml), run `python render_table.py --write`, and open a pull request as described in [CONTRIBUTING.md](CONTRIBUTING.md). CI runs `--check` and fails if the table and the data disagree.
 
-The Grok premium column, the price corrections and the writeups were checked against vendor pricing pages in October 2026. Vendor review scores are left out on purpose.
+The Grok premium column, the price corrections and the writeups were checked against vendor pricing pages on 30 December, heading into 2027. Vendor review scores are left out on purpose.
 
 ## License
 
